@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment Variables (SENSITIVE - MySQL creds, JWT secret, SMTP)
+.env
+.env.local
+.env.production
+
+# MySQL dump / backup files
+*.sql
+*.dump
+
+# Uploaded files (user data)
+uploads/
+public/uploads/
+
+# Firebase Admin SDK key
+**/serviceAccountKey.json
+**/firebase-adminsdk*.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
